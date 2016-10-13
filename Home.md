@@ -1,1 +1,1 @@
-Welcome to the MysteryBags wiki!
+Welcome to the MysteryBags API!
